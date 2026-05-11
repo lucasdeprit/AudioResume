@@ -1,0 +1,22 @@
+name: globalposition_home_feature
+description: Grouped home surface feature package
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+    path: ../../../core
+  repositories:
+    path: ../../../repositories
+  components:
+    path: ../../../components
+  ui_components:
+    path: ../../../ui_components
+
+dev_dependencies:
+  flutter_lints: ^4.0.0

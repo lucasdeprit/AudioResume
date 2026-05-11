@@ -1,0 +1,16 @@
+name: local_ai
+description: Local AI engine adapters and facades
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  core:
+    path: ../core
+  repositories:
+    path: ../repositories
+
+dev_dependencies:
+  lints: ^4.0.0

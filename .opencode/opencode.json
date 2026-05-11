@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "default_agent": "orchestrator",
+
+  "command": {
+    "architecture-task": {
+      "description": "Run architecture-first scoped implementation workflow",
+      "agent": "orchestrator",
+      "template": "Run .opencode/workflows/issue-to-pr.md for the scoped Flutter task. Start with intake and boundary checks. Keep changes within architecture phase limits and package dependency rules."
+    },
+    "issue-to-pr": {
+      "description": "Run issue-to-PR architecture workflow",
+      "agent": "orchestrator",
+      "template": "Run .opencode/workflows/issue-to-pr.md for the scoped Flutter task. Start with intake and boundary checks. Keep changes within architecture phase limits and package dependency rules."
+    }
+  }
+}

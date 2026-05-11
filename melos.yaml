@@ -1,0 +1,10 @@
+name: audio_resume
+
+packages:
+  - packages/**
+
+scripts:
+  analyze:
+    run: dart run melos exec -- "dart analyze ."
+  test:
+    run: dart run melos exec --fail-fast -- "dart test"

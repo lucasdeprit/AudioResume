@@ -1,0 +1,6 @@
+# melos_managed_dependency_overrides: core,repositories
+dependency_overrides:
+  core:
+    path: ../core
+  repositories:
+    path: ../repositories
